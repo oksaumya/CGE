@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGE Practice — Questions, Case Studies & Quiz</title>
+<style>
+:root{--bg:#fbfaf7;--text:#22252b;--muted:#5d6470;--line:#e3e0d8;--card:#fff;--accent:#1f5fa8;--soft:#e8f0fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16.5px}
+nav.top{position:sticky;top:0;z-index:10;background:#1d2733;display:flex;flex-wrap:wrap;gap:4px;padding:10px 16px}
+nav.top a{color:#dfe6ee;text-decoration:none;padding:5px 12px;border-radius:6px;font-size:14.5px}
+nav.top a:hover{background:#2d3b4b;color:#fff}
+nav.top a.home{background:var(--accent);color:#fff;font-weight:700}
+main{max-width:1000px;margin:0 auto;padding:26px 20px 80px}
+header.hero{background:linear-gradient(135deg,#1f5fa8,#163f6e);color:#fff;border-radius:14px;padding:26px 28px;margin-bottom:24px}
+header.hero h1{margin:0 0 6px;font-size:27px} header.hero p{margin:4px 0;opacity:.93} header.hero b{color:#fff}
+h1.sec{font-size:25px;margin:50px 0 8px;padding-bottom:8px;border-bottom:3px solid var(--accent);color:#163f6e;scroll-margin-top:60px}
+h2{font-size:20px;margin:30px 0 10px;color:#1b3a5e}
+b,strong{color:#111}
+ul,ol{padding-left:24px} li{margin:3px 0}
+.muted{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:12px;background:var(--soft);color:var(--accent);border-radius:20px;padding:1px 10px;margin-left:6px;font-weight:600}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::before{content:"▶ ";color:var(--accent);font-size:12px}
+details[open] summary::before{content:"▼ "}
+details .ans{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.case{background:var(--card);border:1px solid var(--line);border-top:5px solid #c94141;border-radius:10px;padding:16px 20px;margin:22px 0}
+.case h2{margin-top:0;color:#8f2525}
+.tip{background:#fff5df;border-left:5px solid #d99a12;border-radius:8px;padding:10px 16px;margin:14px 0}
+.tw{overflow-x:auto} table{border-collapse:collapse;width:100%;background:#fff;font-size:15px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top} th{background:#eef2f7;color:#1b3a5e}
+.btns{margin:10px 0 16px}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:8px 16px;background:var(--accent);color:#fff;margin-right:6px}
+button.ghost{background:#eef2f7;color:#1b3a5e}
+/* quiz */
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.q label{display:block;padding:6px 10px;border-radius:7px;cursor:pointer;margin:3px 0;border:1px solid transparent}
+.q label:hover{background:#f3f6fa}
+.q label.right{background:#e9f6ee;border-color:#2e9a5b}
+.q label.wrong{background:#fdecec;border-color:#c94141}
+.q .why{display:none;font-size:14.5px;color:#2a3a4d;margin-top:6px}
+.q.done .why{display:block}
+#score{font-size:20px;font-weight:800;color:var(--accent);margin:12px 0}
+#topBtn{position:fixed;right:20px;bottom:20px;background:var(--accent);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:20px;padding:0;margin:0}
+@media print{nav.top,#topBtn,.btns,#quiz{display:none} details{border:0;padding:0} details .ans{display:block}}
+</style>
+</head>
+<body>
+<nav class="top">
+  <a class="home" href="index.html">← Notes</a>
+  <a href="#short">A. Short Answers</a>
+  <a href="#long">B. Long Answers</a>
+  <a href="#cases">C. Case Studies</a>
+  <a href="#quiz">D. Quick Quiz</a>
+</nav>
+<main>
+<header class="hero">
+  <h1>CGE Practice Paper</h1>
+  <p><b>Corporate Governance & Ethics in Startups</b> · End-Sem practice</p>
+  <p style="font-size:14.5px">Try to answer each question yourself first, then click to see the model answer. All answers follow the <a href="index.html" style="color:#fff">notes</a>.</p>
+</header>
+
+<div class="tip"><b>How to practise:</b> (1) Read the question. (2) Write or say your answer in 2 minutes (short) or 10 minutes (long). (3) Open the model answer and tick what you missed. (4) Re-try the ones you missed the next day.</div>
+
+<!-- ================= A. SHORT ================= -->
+<h1 class="sec" id="short">A. Short-Answer Questions <span class="tag">2–5 marks</span></h1>
+<div class="btns"><button onclick="toggleAll('short',true)">Show all answers</button><button class="ghost" onclick="toggleAll('short',false)">Hide all</button></div>
+<div id="short-list">
+
+<h2>Module 1 · Foundations</h2>
+<details><summary>1. Define corporate governance. How is it different from management?</summary><div class="ans">
+<b>Corporate governance</b> is the system of rules, practices and processes by which a company is <b>directed, controlled and held to account</b>; it balances the interests of all stakeholders.<br>
+<b>Difference:</b> management <b>runs</b> day-to-day operations (CEO and team); governance <b>oversees</b> that the business is run correctly, ethically and in the right direction (Board). Governance = "doing the right things"; management = "doing things right".<br>
+<i>Example:</i> choosing this week's product feature = management; approving a ₹100 crore loan or a deal with the founder's relative's firm = governance.</div></details>
+
+<details><summary>2. Explain the TAFR pillars of corporate governance.</summary><div class="ans">
+<b>T – Transparency:</b> clear, accurate, timely disclosure of financials, material events and risks.<br>
+<b>A – Accountability:</b> management and Board answer for their decisions and use of money.<br>
+<b>F – Fairness:</b> equal treatment and protection of all stakeholders, especially minority shareholders.<br>
+<b>R – Responsibility:</b> obeying laws and meeting social and environmental duties (licence to operate).<br>
+<i>Example of failure:</i> BluSmart/Gensol: Transparency and Accountability compromised in the use of loan funds.</div></details>
+
+<details><summary>3. What are the 4 Ps of governance?</summary><div class="ans">
+<b>People</b> (right board, directors, managers with clear roles) · <b>Purpose</b> (mission and values guiding decisions) · <b>Process</b> (meetings, approvals, controls, audits, policies) · <b>Performance</b> (honest measurement of results, CEO evaluation, no vanity metrics).</div></details>
+
+<details><summary>4. Name the 8 types of stakeholders. Why are competitors not stakeholders?</summary><div class="ans">
+Founders/Management, Shareholders/Investors, Employees, Customers, Creditors/Lenders, Suppliers, Government/Regulators, Community.<br>
+<b>Competitors</b> are not stakeholders because they do not invest in, work for, buy from, lend to, regulate or live with the company; it owes them no duty except to compete fairly under the law. They are part of the market environment.</div></details>
+
+<details><summary>5. What is Agency Theory? What are agency costs?</summary><div class="ans">
+Agency Theory (Jensen & Meckling, 1976) explains the relationship between <b>principals (shareholders)</b> and <b>agents (managers)</b> when ownership and control are separate. Agents may act in self-interest (perks, high pay, empire-building), and they know more (information asymmetry).<br>
+<b>Agency costs</b> = the costs of monitoring and aligning managers: audits, board fees, incentive schemes, reporting systems.<br>
+<b>Solution:</b> independent board, audits, performance-linked pay, ESOPs.</div></details>
+
+<details><summary>6. Differentiate Agency Theory and Stewardship Theory.</summary><div class="ans">
+<div class="tw"><table><tr><th>Agency</th><th>Stewardship</th></tr>
+<tr><td>Managers self-interested</td><td>Managers trustworthy caretakers</td></tr>
+<tr><td>Motivation: pay, perks, power</td><td>Motivation: purpose, identity, legacy</td></tr>
+<tr><td>Monitor & control</td><td>Empower & trust</td></tr>
+<tr><td>Board = watchdog</td><td>Board = adviser</td></tr></table></div>
+Rule: "Design for stewards, install tripwires for agents."</div></details>
+
+<details><summary>7. What is Resource Dependence Theory? What is the board's role in it?</summary><div class="ans">
+Companies depend on <b>external resources</b> (money, technology, suppliers, talent, government support), so they build relationships to reduce dependence and uncertainty. The <b>board acts as a boundary spanner</b>: directors bring expertise, networks and reputation, regulatory access and investor links.<br><i>Example:</i> a health-tech startup appoints a former hospital administrator as a director.</div></details>
+
+<details><summary>8. Explain Transaction Cost Theory with an example.</summary><div class="ans">
+A firm chooses the option (make in-house vs buy/outsource) that <b>minimises transaction costs</b>: the costs of searching, negotiating, monitoring and enforcing contracts. Key ideas: <b>bounded rationality</b> (can't foresee everything) and <b>opportunism</b> (parties exploit loopholes). Governance (internal controls, formal contracts) reduces these costs.<br><i>Example:</i> outsourcing software needs contracts and monitoring; if that gets costly, hire an in-house team.</div></details>
+
+<details><summary>9. What is Managerial Hegemony? How can it be fixed?</summary><div class="ans">
+The board is legally in charge, but <b>management dominates</b> appointments, the agenda and information, so the board becomes a <b>rubber stamp</b>.<br><b>Fixes:</b> strong independent directors; separate Chair and CEO; independent information; audits; independent committees; CEO evaluation; shareholder participation.</div></details>
+
+<details><summary>10. What is the Political Theory of governance?</summary><div class="ans">
+Governance is a <b>distribution of power</b> among shareholders, managers, employees and government. Decisions come from negotiation and voting. Power comes from shares, voting rights, unions, law and government. It shows why legal rules on board independence are needed.</div></details>
+
+<h2>Module 2 · Startup Lifecycle</h2>
+<details><summary>11. What are the three pillars of the Indian startup ecosystem?</summary><div class="ans">
+<b>Capital</b> (angels, VCs, government funds) · <b>Networking</b> (mentors, incubators, investors, customers) · <b>Operational expertise</b> (know-how to run, comply and scale).</div></details>
+
+<details><summary>12. Who qualifies as a DPIIT-recognised startup?</summary><div class="ans">
+A Pvt Ltd company, LLP or registered partnership; <b>up to 10 years</b> old; turnover <b>≤ ₹200 crore</b> in every year; working on innovation or a scalable model; not formed by splitting an existing business. Deep tech: up to 20 years and ₹300 crore. Benefits: 3-year tax holiday, 80% patent fee rebate, self-certification, fast winding up.</div></details>
+
+<details><summary>13. Explain the common early-stage governance pitfalls.</summary><div class="ans">
+<b>Vanity metrics:</b> impressive but misleading numbers (downloads, GMV, inflated revenue), e.g. GoMechanic.<br>
+<b>Related-party transactions:</b> deals with founders' or relatives' firms without disclosure, approval or arm's-length pricing, e.g. Gensol–BluSmart.<br>
+<b>No runway discipline:</b> overspending without tracking months of cash left, so salaries and vendors go unpaid, e.g. Dunzo.</div></details>
+
+<details><summary>14. List the governance needs at each stage of the startup lifecycle.</summary><div class="ans">
+<b>Ideation:</b> founders' agreement, vesting, NDA, IP assignment.<br>
+<b>Early:</b> small real board, basic financial controls, cap table discipline, minutes.<br>
+<b>Growth:</b> investor and independent directors, regular reporting, delegation of authority, internal audit, HR policies.<br>
+<b>Scale/IPO:</b> SEBI rules, independent directors, committees, continuous disclosure, vigil mechanism.</div></details>
+
+<details><summary>15. Give four benefits of adopting governance early.</summary><div class="ans">
+(1) Investor trust and easier fundraising; (2) cheaper to fix early ("cheap at 3, painful at 300"); (3) prevents fraud and founder over-dominance; (4) IPO/exit readiness: clean minutes, cap table and IP can't be created overnight. Also legal compliance and better decisions.</div></details>
+
+<details><summary>16. Articles of Association vs Shareholders' Agreement.</summary><div class="ans">
+<b>Articles:</b> the company's public rulebook, binding the company, all present and future shareholders.<br><b>SHA:</b> a private contract binding only those who signed.<br>Common mistake: negotiating the SHA but not amending the Articles to match.</div></details>
+
+<h2>Module 3 · Board, Controls & Ethics</h2>
+<details><summary>17. What are the roles of the Board of Directors?</summary><div class="ans">
+Strategy · appointing and evaluating the CEO and succession · capital decisions (fundraising, debt, acquisitions) · <b>establishing internal controls</b> and managing risk · handling conflicts/RPTs · accountability (accurate reporting, compliance, protecting shareholders).</div></details>
+
+<details><summary>18. Executive vs Independent Directors.</summary><div class="ans">
+<b>Executive:</b> full-time in management (CEO, CFO), deep context, but may dominate.<br><b>Independent:</b> no daily role and no material/financial link with the company; gives unbiased oversight, challenges founders and protects minority shareholders. Independence must be real, not cosmetic.</div></details>
+
+<details><summary>19. What are the characteristics of a good board?</summary><div class="ans">
+<b>Independence</b> (challenge decisions, curb founder dominance) · <b>diversity of skills</b> (industry, finance, legal, operations) · <b>separation of Chair (oversight) and CEO (execution)</b> · a mix of executive and non-executive directors · committees · prepared, engaged directors.</div></details>
+
+<details><summary>20. Explain the roles of the Audit Committee, NRC and Risk & Compliance Committee.</summary><div class="ans">
+<b>Audit:</b> financial reporting integrity, internal controls, external auditor, RPTs, whistleblower mechanism.<br><b>NRC:</b> appoints directors and senior management, sets executive pay, CEO succession, director evaluation.<br><b>Risk & Compliance:</b> identifies and monitors operational, financial, legal, cyber and environmental risks and compliance (mandatory for the top 1,000 listed companies).</div></details>
+
+<details><summary>21. Internal audit vs external audit.</summary><div class="ans">
+<b>Internal:</b> ongoing, by the company's team or a hired firm, reports to the Audit Committee; checks processes, controls, risk and efficiency.<br><b>External:</b> annual, by an independent CA firm, mandatory; gives an opinion that the financial statements are <b>"true and fair"</b> for shareholders and the public.</div></details>
+
+<details><summary>22. What is a whistleblower policy? Who must have one in India?</summary><div class="ans">
+A confidential (even anonymous) reporting channel for fraud or unethical conduct, with <b>protection from retaliation</b>. Under Companies Act s.177, a vigil mechanism is mandatory for <b>listed companies, companies accepting public deposits, and those borrowing over ₹50 crore</b> from banks/PFIs. It is overseen by the <b>Audit Committee</b> and disclosed on the website and in the Board's report.</div></details>
+
+<details><summary>23. What does POSH require?</summary><div class="ans">
+POSH Act 2013: employers with <b>10+ employees</b> need a policy and an <b>Internal Committee</b>: a senior woman as presiding officer, 2+ employee members, 1 external member, and at least half women. Complaint within 3 months; inquiry within 90 days; annual report.</div></details>
+
+<details><summary>24. What is "tone at the top"?</summary><div class="ans">
+The ethical climate set by the board and senior leaders through their <b>own behaviour</b>. Employees copy what leaders do. Bad tone ("growth at any cost") led to Volkswagen's Dieselgate and Uber's toxic culture. Built through ethical leaders, a code of conduct, a speak-up culture and an independent board.</div></details>
+
+<details><summary>25. What are directors' fiduciary duties?</summary><div class="ans">
+<b>Care</b> (informed decisions), <b>loyalty</b> (company first, disclose conflicts), <b>good faith and oversight</b> (act on red flags). Section 166 of the Companies Act requires acting in good faith for the company, employees, shareholders, community and environment.</div></details>
+
+<h2>Module 4 · Lifecycle, Family, ESG, HR, Risk, Conflict</h2>
+<details><summary>26. Explain the Three-Circle Model of family business.</summary><div class="ans">
+Tagiuri & Davis (Harvard, 1982): a family business = 3 overlapping systems: <b>Family, Ownership, Business</b>. People can sit in one, two or all three, giving <b>7 seats</b>, each with different interests (e.g. a family shareholder with no job wants dividends; a family executive wants reinvestment). Most family fights are <b>role conflicts dressed up as personality conflicts</b>.</div></details>
+
+<details><summary>27. What is a family constitution? What is a family council?</summary><div class="ans">
+<b>Family constitution:</b> a written framework of family values and policies: employment criteria, ownership and dividends, succession, conflict resolution. It can't override the law.<br><b>Family council:</b> a forum for family–business communication and policies; it does <b>not</b> replace the board.</div></details>
+
+<details><summary>28. What is ESG? Name the components.</summary><div class="ans">
+ESG = Environmental, Social, Governance: how responsibly a company operates and how this affects its risk and performance.<br><b>E:</b> carbon, water, waste, climate risk. <b>S:</b> labour, safety, diversity, data privacy, community. <b>G:</b> board independence, pay, accounting, ethics, tax transparency. Reported in India through <b>BRSR</b>; globally through GRI.</div></details>
+
+<details><summary>29. How does MSCI rate ESG?</summary><div class="ans">
+AAA (best) to CCC (worst), <b>relative to industry peers</b>, measuring resilience to <b>financially material</b> ESG risks. 3 pillars → 10 themes → 35 key issues. Each issue: exposure vs management (higher exposure needs stronger management); controversies deduct. Governance is assessed for every company (start at 10, deduct) with at least a <b>33%</b> weight.</div></details>
+
+<details><summary>30. Explain the 50% wage rule with an example.</summary><div class="ans">
+Under the Code on Wages, "wages" = basic + DA + retaining allowance. Allowances above <b>50% of total pay</b> are added back to wages.<br>Total ₹60,000 (basic ₹18,000, allowances ₹42,000). 50% = ₹30,000; excess = ₹12,000; <b>wages = ₹30,000</b>. It stops employers keeping basic pay low to cut PF and gratuity.</div></details>
+
+<details><summary>31. What HR duties switch on at 1, 10 and 20 employees?</summary><div class="ans">
+<b>Day 1:</b> appointment letters, payroll (TDS, Professional Tax), leave tracking, Shops & Establishments registration.<br><b>10:</b> ESIC (wages ≤ ₹21,000), POSH policy and Internal Committee.<br><b>20:</b> EPF (₹25,000 ceiling), Grievance Redressal Committee.</div></details>
+
+<details><summary>32. Name the 8 categories of startup risk.</summary><div class="ans">
+Market, Financial, Operational, Legal & regulatory, Technology, People, Reputational, Ethical. E.g. Paytm Payments Bank (regulatory), Ola Electric (operational), Dunzo (financial runway), Rapido (reputational/misleading ads), Gensol (ethical).</div></details>
+
+<details><summary>33. Explain the 4T model of risk response.</summary><div class="ans">
+<b>Tolerate</b> (accept low-impact risk, e.g. occasional late delivery) · <b>Treat</b> (reduce it, e.g. two-person payment approval) · <b>Transfer</b> (insurance, contract, e.g. cyber insurance) · <b>Terminate</b> (stop the activity, e.g. drop an unsafe feature).</div></details>
+
+<details><summary>34. What is the "sunlight test"?</summary><div class="ans">
+Ask: "Would this decision survive if it became public?" (Louis Brandeis: "Sunlight is the best disinfectant"). Hidden diversion of loan money fails; delaying a launch for safety and telling investors passes.</div></details>
+
+<details><summary>35. Explain the five Thomas–Kilmann conflict styles.</summary><div class="ans">
+Based on <b>assertiveness</b> and <b>cooperativeness</b>: Competing (high/low, "my way"), Accommodating (low/high, "your way"), Avoiding (low/low, "not now"), Compromising (medium/medium, "meet halfway"), Collaborating (high/high, "both win"). No style is always right.</div></details>
+
+<details><summary>36. Positions vs interests; what is BATNA?</summary><div class="ans">
+<b>Position</b> = what I say I want; <b>interest</b> = why I want it (orange story: juice vs peel). <b>BATNA</b> = Best Alternative To a Negotiated Agreement, i.e. what you do if talks fail; a strong BATNA gives power.</div></details>
+</div>
+
+<!-- ================= B. LONG ================= -->
+<h1 class="sec" id="long">B. Long-Answer Questions <span class="tag">8–15 marks</span></h1>
+<p class="muted">Model answers are given as outlines. Expand each point into 2–3 lines in the exam.</p>
+<div class="btns"><button onclick="toggleAll('long',true)">Show all answers</button><button class="ghost" onclick="toggleAll('long',false)">Hide all</button></div>
+<div id="long-list">
+
+<details><summary>1. Explain the major theories of corporate governance and their relevance to startups.</summary><div class="ans">
+<b>Intro:</b> theories explain why governance is needed and how to design it.<br>
+<ol><li><b>Agency:</b> principal–agent conflict, agency costs. Startup: investors vs founders; SHA rights, audits, ESOPs.</li>
+<li><b>Stewardship:</b> founders as caretakers; empower; board as adviser (early stage).</li>
+<li><b>Stakeholder:</b> all stakeholders; s.166; ESG.</li>
+<li><b>Resource Dependence:</b> board brings resources; advisors and investors as connectors.</li>
+<li><b>Transaction Cost:</b> make vs buy; contracts and controls reduce friction.</li>
+<li><b>Managerial Hegemony:</b> founder-dominated, rubber-stamp board (BYJU'S); independent directors.</li>
+<li><b>Political:</b> power balance among owners, managers, employees.</li></ol>
+Add the comparison table. <b>Example:</b> Tata–Mistry through agency + stewardship + stakeholder. <b>Conclusion:</b> no single theory is enough; "design for stewards, install tripwires for agents."</div></details>
+
+<details><summary>2. Discuss the stakeholders of a startup, their interests and the governance mechanisms that protect them.</summary><div class="ans">
+Definition (Freeman) → the 8-stakeholder table (interest / failure / mechanism) → why competitors are excluded → large-company view → an example (Ola Electric: suppliers and customers; Byju's: employees' PF) → conclusion: balancing interests creates long-term value.</div></details>
+
+<details><summary>3. "Governance should grow with the company." Discuss governance across the corporate lifecycle.</summary><div class="ans">
+Flow: Founder control → Investor oversight → Professional management → Formal governance → Complex governance.<br>
+For each stage give its characteristics, governance focus and an example: Early (founders' agreement, IP; PhonePe/BharatPe name case), Seed (investor rights, reporting; GoMechanic diligence), Scaling (professional management, risk; Uber), Public (independent directors, committees, disclosure; Ola Electric), Conglomerate (RPT, minority protection, dual power, succession; Tata). Add the lawyer's point: <b>the cost of fixing rises at every stage</b>. Conclusion.</div></details>
+
+<details><summary>4. Explain the role, structure and composition of the Board. What makes a board effective?</summary><div class="ans">
+Board as the bridge between owners and management → 6 roles → board vs management vs advisors → types of directors table → good board: independence, skills diversity, Chair/CEO separation → committees (Audit, NRC, Risk) → board at the early/growth/IPO stages (legal minimums) → 4 steps to form a board → Uber/BYJU'S as failures and Infosys as a success → conclusion.</div></details>
+
+<details><summary>5. Explain internal controls, auditing and whistleblower protocols as tools of governance.</summary><div class="ans">
+Internal controls: definition; the board establishes them; 4 controls (approvals, expense policy, segregation of duties, records); Gensol link.<br>
+Audit: purpose ("true and fair"), benefits, internal vs external table; GoMechanic ("first audit by an outsider").<br>
+Whistleblower: definition, legal requirement (s.177, ₹50 cr), Audit Committee oversight, features of a good policy, Infosys (worked) vs Boeing/MediQuick (suppressed).<br>
+Conclusion: prevention + detection + a speak-up culture.</div></details>
+
+<details><summary>6. Discuss governance challenges in family businesses and suggest solutions.</summary><div class="ans">
+Definition, strengths and challenges → Three-Circle Model and 7 seats → kitchen-table vs boardroom logic → Indian overlay (promoter, HUF, WhatsApp shadow board) → agency in family firms (principal vs principal, altruism) → solutions: board with independents, family council and assembly, family constitution, succession planning, merit-based hiring (nepotism), financial controls, no family member checking another family member (BharatPe) → cases: BYJU'S, Godrej, Murugappa, Reliance.</div></details>
+
+<details><summary>7. What is ESG? Why does it matter to investors, and how is it rated?</summary><div class="ans">
+Value creation → sustainable value (Hart & Milstein) → Friedman to the stakeholder view → E/S/G components → BRSR/GRI → why investors care (long-term risk, ESG investing) → MSCI: 4 questions, materiality, pillars/themes/issues, exposure vs management, weights, controversies, governance floor, letter bands and the worked example → financial vs impact materiality → VW as an ESG failure.</div></details>
+
+<details><summary>8. "HR compliance starts with the first hire." Discuss with reference to Indian law.</summary><div class="ans">
+Definition → why start early (table) → legal map: 4 Labour Codes (21 Nov 2025, replaced 29 laws), POSH, DPDP, Shops Act → 7 core policies and timing → 50% wage rule example → headcount ladder 1/10/20 → gig workers, employee data → cases: Thalikart, Byju's PF, Dunzo → "law is the floor, ethics the ceiling".</div></details>
+
+<details><summary>9. How can a startup manage risk responsibly? Use governance and ethics tools.</summary><div class="ans">
+Calculated vs reckless risk table → 8-risk map with Indian examples → likelihood × impact, known vs unknown → "governance from the first rupee" → 5 mechanisms → risk register and risk appetite (red lines) → conflict-of-interest test → 7 ethical questions, sunlight test, speak-up culture → 4T → BluSmart / MediQuick application → takeaways.</div></details>
+
+<details><summary>10. Explain the Thomas–Kilmann model. Analyse Indian conflicts using it.</summary><div class="ans">
+Define conflict (Thomas) → 2 dimensions → 5 styles with when-to-use and risks → choosing table → Indian cases: Ambani (competing → compromising, mediation), Tata–Mistry (competing), Zomato–NRAI (competing → compromise), Godrej (collaborating), Urban Company (competing against weaker parties), Dunzo (avoiding) → power and ethics → tools (interests, BATNA, mediation) → conclusion.</div></details>
+
+<details><summary>11. Compare the governance failures at BYJU'S, Uber, Boeing and Volkswagen.</summary><div class="ans">
+<div class="tw"><table><tr><th>Case</th><th>Core failure</th><th>Pillar</th><th>Missing mechanism</th></tr>
+<tr><td>BYJU'S</td><td>Founder centralisation, late accounts, family-only board</td><td>T, A</td><td>Independent board, financial reporting discipline</td></tr>
+<tr><td>Uber</td><td>Unchecked founder, toxic culture, Greyball</td><td>R, A</td><td>Board guardrails, HR grievance/POSH</td></tr>
+<tr><td>Boeing</td><td>Profit/speed over safety; warnings suppressed</td><td>R, A</td><td>Board safety oversight, whistleblower channel</td></tr>
+<tr><td>VW</td><td>Emissions cheating, authoritarian culture</td><td>T, R</td><td>Compliance, independent board, tone at the top</td></tr></table></div>
+Common thread: growth/profit above ethics + weak independent oversight.</div></details>
+
+<details><summary>12. Explain conflict sources, stages and resolution tools in organisations.</summary><div class="ans">
+3 views of conflict; task/process/relationship; 8 sources (fix the structure first); 5 levels; 5 stages (latent → aftermath); Glasl escalation; tools: interests vs positions, principled negotiation + BATNA, NVC (OFNR), third-party ladder, Indian legal toolkit; prevention by design and psychological safety.</div></details>
+</div>
+
+<!-- ================= C. CASES ================= -->
+<h1 class="sec" id="cases">C. Case-Study Practice</h1>
+<div class="tip"><b>Template:</b> Facts → Issues → Stakeholders → Theory → TAFR → Missing mechanisms → Recommendations → Lesson.</div>
+
+<div class="case">
+<h2>Case 1: GreenRide EV (based on BluSmart/Gensol)</h2>
+<p>GreenRide runs an electric-cab service. Its promoters also control a listed company, PowerGen, which borrowed ₹900 crore from public-sector lenders to buy EVs and lease them to GreenRide. A regulator later finds that fewer EVs were delivered than paid for, that money went through a promoter-linked firm to buy a luxury apartment, and that "no-default" letters given to rating agencies were forged. Cabs stop, salaries are delayed and the share price crashes.</p>
+<ol><li>Which TAFR pillars were compromised? Explain.</li><li>Which governance theory best explains the problem?</li><li>Identify the stakeholders who were harmed.</li><li>What controls could have prevented this?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li><b>Transparency</b> (hidden diversion, forged letters, opacity on fleet and debt) and <b>Accountability</b> (no one checked the use of loan funds; promoters not answerable). Fairness to minority shareholders and lenders also failed.</li>
+<li><b>Agency theory:</b> promoters (agents) used lenders' and shareholders' (principals') money for personal benefit; information asymmetry. Also a <b>related-party transaction</b> problem.</li>
+<li>Public lenders (IREDA/PFC-type), minority shareholders, drivers, riders, employees, rating agencies, and the wider EV/startup ecosystem's credibility.</li>
+<li>Loan covenants with end-use monitoring and certificates; <b>RPT approval</b> by independent directors under s.188 at arm's length; Audit Committee review; segregation of duties and second sign-off on payments to related entities; an independent internal audit and asset verification; a whistleblower channel; independent directors on both boards.</li></ol>
+<b>Lesson:</b> "A good idea with manageable business risk, sunk by governance."</div></details>
+</div>
+
+<div class="case">
+<h2>Case 2: LearnFast (based on BYJU'S)</h2>
+<p>LearnFast, an edtech valued at $20 billion, keeps filing annual accounts late. It buys several foreign companies quickly. Its auditor resigns, citing delayed financials. Three investor directors resign; the board is left with the founder, his wife and his brother. Employees later learn that PF was deducted from their pay but not deposited.</p>
+<ol><li>Identify the governance failures.</li><li>Explain the case using the Three-Circle Model and agency theory.</li><li>Redesign LearnFast's governance.</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li>Late financial reporting (transparency); auditor exit ignored; family-only board (no independence, managerial hegemony); weak controls over the acquisition spree; PF misuse (fairness to employees, legal breach); growth over cash flow.</li>
+<li><b>Three circles:</b> the founders sit in seat 7 (family + owner + business), so the board became a family ring and no outsider could check. <b>Agency:</b> a <b>principal vs principal</b> conflict, with the controlling family vs minority investors who can't protect themselves. A stewardship reading also exists (founders reportedly pledged personal assets), but stewardship without checks enables entrenchment.</li>
+<li>A majority of independent seats plus investor nominees; a non-family CFO and head of controls; an Audit Committee chaired by an independent director; an internal audit; <b>tripwires</b> (e.g. automatic board review if accounts are late or the auditor resigns); a PF compliance calendar; acquisition approval with due diligence; a family forum kept outside the boardroom.</li></ol></div></details>
+</div>
+
+<div class="case">
+<h2>Case 3: Thalikart HR audit</h2>
+<p>A 14-person food startup: hires via WhatsApp with no letters; basic pay is ₹12,000 of ₹45,000; no EPF; no ESIC for ₹18,000 staff; 66-hour weeks with flat ₹100 overtime; a harassment complaint "sorted over chai"; no grievance committee; ID scans on an open Drive link; no Shops Act registration; maternity refused at 4 months.</p>
+<ol><li>Which are violations and which are legal?</li><li>Which would you fix first, and why?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li><b>Violations (8):</b> no appointment letter; basic only 27% (breaks the 50% rule); no ESIC (10+ employees); 66-hour weeks and flat overtime (48-hour limit, 2× OT); no POSH committee (10+); ID scans exposed (DPDP Act); no Shops Act registration; maternity refused (eligible after 80 days). <b>Legal (2 traps):</b> no EPF (starts at 20); no grievance committee (starts at 20).</li>
+<li>Fix the <b>POSH complaint</b> first (constitute an Internal Committee, handle the complaint fairly): it is a live harm to a person with legal and reputational risk. Then secure the personal data, and fix hours and maternity. Explain: people's safety and rights come before paperwork.</li></ol></div></details>
+</div>
+
+<div class="case">
+<h2>Case 4: MediQuick launch decision</h2>
+<p>An AI triage app with 4 months of cash. Testing shows chest-pain and stroke cases sometimes told to "rest at home", with worse results in Kannada. The investor director wants launch in 4 weeks to hit 5 lakh users. Two engineers who objected were moved or sidelined. There is no whistleblower policy. The independent director hasn't seen the results.</p>
+<ol><li>Identify risks and who bears them.</li><li>Which failures have already happened?</li><li>As the independent director, what resolution would you propose?</li><li>What if the founders insist on launching?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li>Patient safety (patients, the most serious, with no voice) · regulatory (unlicensed medical-device software; company/directors) · financial (runway; staff, investors) · people (engineer retaliation) · data ethics (selling health data; weak consent; children) · reputational · language bias (small-town Kannada users).</li>
+<li>Concerns suppressed and retaliation (no speak-up channel); information withheld from the independent director (duty of care, information asymmetry); meaningless tick-box consent and a misleading disclaimer; no risk register or red lines.</li>
+<li><b>Option C:</b> a limited clinic launch with a doctor reviewing every Red/Amber result, plus a bridge loan. Red lines: chest-pain/stroke always Red, Kannada accuracy threshold, CDSCO clarity. Prevention: rule override (CTO). Detection: weekly outcome audit reported to the board. Whistleblower policy reporting to the independent director; protect the engineers.</li>
+<li>Under <b>s.166</b>: demand the data, record dissent in the minutes, use approval rights, demand an independent safety review, refuse to approve; if lives are at risk, resign with reasons and/or report to the regulator.</li></ol></div></details>
+</div>
+
+<div class="case">
+<h2>Case 5: Tata–Mistry</h2>
+<p>A charitable trust holds about two-thirds of a holding company; a business family holds about 18%. A member of that family is appointed Executive Chairman in 2012, pushes restructuring of loss-making units, and clashes with the trust. In 2016 the board removes him in one meeting. Tribunals disagree; in 2021 the Supreme Court upholds the removal.</p>
+<ol><li>Who are the principals and agents?</li><li>Was this a failure of management, the board, or the governance structure?</li><li>Which conflict-management style was used, and what would have been better?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li>Principals: shareholders, i.e. the controlling Tata Trusts and the minority SP Group. Agent: Cyrus Mistry (and the board acting for shareholders). There is also a principal-vs-principal conflict (majority vs minority).</li>
+<li>Best argued as a <b>failure of the governance structure</b>: an unclear <b>dual power structure</b> between the Trusts and the board, no clear consultation and reserved-matter protocol, and a weak succession/transition process. Legally valid, but costly.</li>
+<li><b>Competing</b> (board power, then litigation). Better: <b>collaborating</b> or a staged, private transition using mediation, written governance protocols defining the Trusts' role, and strong independent directors (compare Godrej 2024).</li></ol></div></details>
+</div>
+
+<div class="case">
+<h2>Case 6: Mojocare / GoMechanic (fudged numbers)</h2>
+<p>A funded startup's founders admit to inflating revenue through fake invoices and round-tripping inventory. During a new funding round, investor diligence and a forensic audit confirm it. 70–80% of staff are let go.</p>
+<ol><li>Analyse using TAFR and the stage of the company.</li><li>Could it have been averted?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li><b>T:</b> fake revenue (vanity metrics, misrepresentation). <b>A:</b> no one independent checked. <b>F:</b> investors and employees bore the losses. <b>R:</b> legal and ethical breach. Stage: <b>growth</b> (post-funding pressure to show numbers; "growth at all costs").</li>
+<li>Yes: an independent director and Audit Committee; internal audit and revenue-recognition controls; honest monthly MIS including bad news; a whistleblower channel; a tone at the top of "failure is fine, fraud is not". Lesson: "Diligence is the enforcement mechanism"; internal audit should come first.</li></ol></div></details>
+</div>
+
+<div class="case">
+<h2>Case 7: Two siblings and a cousin (family business)</h2>
+<p>A family company run by two siblings: one wants to reinvest profits, the other wants high dividends. A cousin without the required experience applies for a senior role. There is no written family employment policy.</p>
+<ol><li>Which interests in the Three-Circle Model conflict?</li><li>How should the dividend and hiring questions be decided?</li><li>Which structures should be introduced?</li></ol>
+<details><summary>Model answer</summary><div class="ans">
+<ol><li>Ownership interest (dividends, seat 4 thinking) vs business interest (reinvestment, seat 5/7). A family claim (cousin) vs business merit.</li>
+<li>Dividends: the board decides on a documented business case (cash flow, debt, growth plan) under a <b>dividend policy</b>. Hiring: assess the cousin against the same job criteria as outsiders; employing a relative is fine only if merit-based (otherwise nepotism).</li>
+<li>A family constitution (employment criteria, dividend principles, conflict resolution), a family council, independent directors, succession planning, and mediation if the dispute escalates.</li></ol></div></details>
+</div>
+
+<!-- ================= D. QUIZ ================= -->
+<h1 class="sec" id="quiz">D. Quick Quiz (self-check)</h1>
+<p class="muted">Click an option, and the explanation appears. Your score updates automatically.</p>
+<div id="score">Score: 0 / 0</div>
+<div id="quizBox"></div>
+<button onclick="resetQuiz()">↺ Reset quiz</button>
+
+<p class="muted" style="text-align:center;margin-top:40px">← <a href="index.html">Back to the full notes</a> · All the best! 🎯</p>
+</main>
+<button id="topBtn" title="Back to top" onclick="window.scrollTo({top:0})">↑</button>
+
+<script>
+function toggleAll(id,open){document.querySelectorAll('#'+id+'-list details').forEach(d=>d.open=open)}
+const Q=[
+["Corporate governance is best described as how a company is…",["Marketed and sold","Directed, controlled and held to account","Funded and valued","Managed day to day"],1,"Definition from the course: directed, controlled and held to account."],
+["Which is NOT a stakeholder?",["Creditors","Community","Competitors","Regulators"],2,"Competitors have no stake or duty relationship with the company."],
+["In Agency Theory, the 'principal' is the…",["Manager","Shareholder / owner","Auditor","Regulator"],1,"Owners are principals; managers are agents."],
+["A board that just approves whatever the CEO proposes reflects…",["Stewardship theory","Managerial hegemony theory","Stakeholder theory","Transaction cost theory"],1,"Rubber-stamp board = managerial hegemony."],
+["The board as a 'boundary spanner' bringing networks and expertise comes from…",["Resource Dependence Theory","Agency Theory","Political Theory","Stewardship Theory"],0,"RDT: the board links the firm to external resources."],
+["Which committee oversees the whistleblower (vigil) mechanism?",["NRC","CSR Committee","Audit Committee","Stakeholders Relationship Committee"],2,"Companies Act s.177: the Audit Committee oversees the vigil mechanism."],
+["The NRC mainly handles…",["Financial statements","Executive pay, appointments and succession","Environmental risk","Customer complaints"],1,"Nomination & Remuneration Committee."],
+["Minimum directors for a private limited company in India:",["1","2","3","7"],1,"2 directors, at least one resident in India."],
+["A POSH Internal Committee is mandatory from how many employees?",["1","10","20","50"],1,"10 or more employees."],
+["EPF registration is mandatory from…",["Day 1","10 employees","20 employees","100 employees"],2,"EPF at 20; ESIC and POSH at 10."],
+["Total pay ₹50,000, basic ₹15,000, allowances ₹35,000. Wages under the Code on Wages?",["₹15,000","₹25,000","₹30,000","₹35,000"],1,"50% = 25,000; excess 10,000; wages = 15,000 + 10,000 = 25,000."],
+["Paid maternity leave for the first two children:",["12 weeks","18 weeks","26 weeks","52 weeks"],2,"26 weeks; eligible after 80 days of service."],
+["Buying cyber insurance is which 'T' of the 4T model?",["Tolerate","Treat","Transfer","Terminate"],2,"Shifting risk to another party = Transfer."],
+["BluSmart/Gensol mainly compromised which pillars?",["Fairness & Responsibility","Transparency & Accountability","Only Responsibility","None"],1,"Loan agreements and use of funds: Transparency and Accountability compromised."],
+["Investor wants 25%, founders offer 15%, they settle at 20%. This is…",["Competing","Avoiding","Compromising","Collaborating"],2,"Meeting halfway = compromising."],
+["The Godrej 2024 family realignment is an example of…",["Competing","Collaborating","Avoiding","Accommodating"],1,"Years of talks, zero lawsuits, both sides' needs met."],
+["The Three-Circle Model's circles are…",["Family, Ownership, Business","Board, CEO, Investors","Family, Board, Government","Owners, Lenders, Staff"],0,"Tagiuri & Davis: Family, Ownership, Business (7 seats)."],
+["MSCI ESG ratings are judged…",["In absolute terms across all firms","Relative to industry peers","By government","By customers"],1,"AAA–CCC relative to industry peers."],
+["A post-employment non-compete clause in India is…",["Fully enforceable","Void under s.27 Indian Contract Act","Enforceable for 2 years","Required by law"],1,"Restraint of trade, so void."],
+["Which is a vanity metric?",["Cash runway","Paying customers' retention","App downloads","Unit economics"],2,"Downloads look good but don't show real health."],
+["Directors' duties of good faith toward employees, community and environment are in…",["Section 166","Section 188","Section 135","Section 27"],0,"Companies Act 2013, Section 166."],
+["Under the conflict-of-interest test, if 'Do I gain?' is yes, you must also…",["Keep it secret","Disclose, step out of the decision, and deal at arm's length","Resign immediately","Ask the CEO"],1,"Q2, Q3, Q4 must all be yes."]
+];
+let score=0,answered=0;
+function render(){const box=document.getElementById('quizBox');box.innerHTML='';
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';
+d.innerHTML='<p>'+(i+1)+'. '+q[0]+'</p>'+q[1].map((o,j)=>'<label data-j="'+j+'">'+String.fromCharCode(65+j)+') '+o+'</label>').join('')+'<div class="why">💡 '+q[3]+'</div>';
+d.querySelectorAll('label').forEach(l=>l.onclick=()=>{if(d.classList.contains('done'))return;d.classList.add('done');answered++;
+const j=+l.dataset.j;if(j===q[2]){score++;l.classList.add('right')}else{l.classList.add('wrong');d.querySelector('[data-j="'+q[2]+'"]').classList.add('right')}
+document.getElementById('score').textContent='Score: '+score+' / '+answered+(answered===Q.length?'  ·  Finished! '+Math.round(score*100/Q.length)+'%':'')});
+box.appendChild(d)})}
+function resetQuiz(){score=0;answered=0;document.getElementById('score').textContent='Score: 0 / 0';render()}
+render();
+</script>
+</body>
+</html>
